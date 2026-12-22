@@ -1,0 +1,6 @@
+{
+  "name": "SteelSpec IFC Metric Review",
+  "description": "Engineering comparison and completion audit workbench for structural steel stick-model IFC files against final 3D fabrication IFC models and structural PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
